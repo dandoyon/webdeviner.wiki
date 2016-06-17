@@ -8,4 +8,3 @@ Welcome to the webdeviner wiki!
 1. material
 
 * Write first test
-
