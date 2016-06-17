@@ -5,6 +5,5 @@ Welcome to the webdeviner wiki!
 
 1. angular
 1. karma
-1. material
 
 * Write first test
